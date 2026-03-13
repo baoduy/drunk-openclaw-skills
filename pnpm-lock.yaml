@@ -141,8 +141,8 @@ packages:
     resolution: {integrity: sha512-gmBGslpoQJtgnMAvOVqGZpEz9dyoKTCzy2nfz/n8aIFhN/jCE/rCmcxabB6jOOHV+0WNnylOxaxBQPSvcWklhA==}
     engines: {node: '>=12'}
 
-  undici@7.21.0:
-    resolution: {integrity: sha512-Hn2tCQpoDt1wv23a68Ctc8Cr/BHpUSfaPYrkajTXOS9IKpxVRx/X5m1K2YkbK2ipgZgxXSgsUinl3x+2YdSSfg==}
+  undici@7.24.1:
+    resolution: {integrity: sha512-5xoBibbmnjlcR3jdqtY2Lnx7WbrD/tHlT01TmvqZUFVc9Q1w4+j5hbnapTqbcXITMH1ovjq/W7BkqBilHiVAaA==}
     engines: {node: '>=20.18.1'}
 
   yoctocolors@2.1.2:
@@ -194,7 +194,7 @@ snapshots:
       ora: 9.3.0
       p-retry: 7.1.1
       semver: 7.7.4
-      undici: 7.21.0
+      undici: 7.24.1
 
   cli-cursor@5.0.0:
     dependencies:
@@ -270,6 +270,6 @@ snapshots:
     dependencies:
       ansi-regex: 6.2.2
 
-  undici@7.21.0: {}
+  undici@7.24.1: {}
 
   yoctocolors@2.1.2: {}
